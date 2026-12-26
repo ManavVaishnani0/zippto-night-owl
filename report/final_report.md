@@ -364,5 +364,3 @@ The project includes:
 The original dataset and intermediate analysis outputs should be kept private unless their distribution terms explicitly permit public sharing. Do not publish customer-level personal data.
 
 ---
-
-**End of Report**
